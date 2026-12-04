@@ -3,7 +3,7 @@ import { useForm, ValidationError } from '@formspree/react';
 import { BiText } from '../components/common/BiText';
 import { CheckIcon, InstagramIcon, LocationPinIcon, MailIcon } from '../components/common/Icons';
 
-const FORMSPREE_FORM_ID = 'mbgonwek';
+const FORMSPREE_FORM_ID = 'xrpkzegw';
 
 export function ContactPage() {
   const [state, handleSubmit, reset] = useForm(FORMSPREE_FORM_ID);
